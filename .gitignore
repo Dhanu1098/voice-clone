@@ -1,0 +1,7 @@
+outputs/*.wav
+uploads/
+voices/*.mp3
+voices/*.wav
+__pycache__/
+*.pyc
+.env
